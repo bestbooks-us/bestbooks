@@ -1,0 +1,2377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="478.405" tests="448" failures="169">
+  <testsuite name="Root Suite" timestamp="2026-04-17T04:02:50" tests="0" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Testing RPC method: total" timestamp="2026-04-17T04:02:50" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\1-total.test.js" time="4.715" failures="1">
+    <testcase name="Testing RPC method: total should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: total should verify total JSON-RPC method does exist" time="0.000" classname="should verify total JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: total should return a valid response from total" time="0.586" classname="should return a valid response from total">
+    </testcase>
+    <testcase name="Testing RPC method: total should fail gracefully when params are invalid" time="0.012" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\1-total.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: subtract" timestamp="2026-04-17T04:02:54" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\10-subtract.test.js" time="4.075" failures="1">
+    <testcase name="Testing RPC method: subtract should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: subtract should verify subtract JSON-RPC method does exist" time="0.000" classname="should verify subtract JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: subtract should return a valid response from subtract" time="0.009" classname="should return a valid response from subtract">
+    </testcase>
+    <testcase name="Testing RPC method: subtract should fail gracefully when params are invalid" time="0.011" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\10-subtract.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-NoteToFinancialStatements" timestamp="2026-04-17T04:02:58" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\100-reporting-NoteToFinancialStatements.test.js" time="4.063" failures="1">
+    <testcase name="Testing RPC method: reporting-NoteToFinancialStatements should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-NoteToFinancialStatements should verify reporting-NoteToFinancialStatements JSON-RPC method does exist" time="0.000" classname="should verify reporting-NoteToFinancialStatements JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-NoteToFinancialStatements should return a valid response from reporting-NoteToFinancialStatements" time="0.019" classname="should return a valid response from reporting-NoteToFinancialStatements">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\100-reporting-NoteToFinancialStatements.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-NoteToFinancialStatements should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-StatementCashFlows" timestamp="2026-04-17T04:03:02" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\101-reporting-StatementCashFlows.test.js" time="4.200" failures="1">
+    <testcase name="Testing RPC method: reporting-StatementCashFlows should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-StatementCashFlows should verify reporting-StatementCashFlows JSON-RPC method does exist" time="0.001" classname="should verify reporting-StatementCashFlows JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-StatementCashFlows should return a valid response from reporting-StatementCashFlows" time="0.119" classname="should return a valid response from reporting-StatementCashFlows">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\101-reporting-StatementCashFlows.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-StatementCashFlows should fail gracefully when params are invalid" time="0.018" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-StatementChangeInEquity" timestamp="2026-04-17T04:03:07" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\102-reporting-StatementChangeInEquity.test.js" time="4.113" failures="1">
+    <testcase name="Testing RPC method: reporting-StatementChangeInEquity should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-StatementChangeInEquity should verify reporting-StatementChangeInEquity JSON-RPC method does exist" time="0.000" classname="should verify reporting-StatementChangeInEquity JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-StatementChangeInEquity should return a valid response from reporting-StatementChangeInEquity" time="0.027" classname="should return a valid response from reporting-StatementChangeInEquity">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\102-reporting-StatementChangeInEquity.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-StatementChangeInEquity should fail gracefully when params are invalid" time="0.020" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-RetainedEarnings" timestamp="2026-04-17T04:03:11" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\103-reporting-RetainedEarnings.test.js" time="4.074" failures="1">
+    <testcase name="Testing RPC method: reporting-RetainedEarnings should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-RetainedEarnings should verify reporting-RetainedEarnings JSON-RPC method does exist" time="0.000" classname="should verify reporting-RetainedEarnings JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-RetainedEarnings should return a valid response from reporting-RetainedEarnings" time="0.009" classname="should return a valid response from reporting-RetainedEarnings">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\103-reporting-RetainedEarnings.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-RetainedEarnings should fail gracefully when params are invalid" time="0.008" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-PurchaseOrder" timestamp="2026-04-17T04:03:15" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\104-reporting-PurchaseOrder.test.js" time="4.056" failures="1">
+    <testcase name="Testing RPC method: reporting-PurchaseOrder should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-PurchaseOrder should verify reporting-PurchaseOrder JSON-RPC method does exist" time="0.000" classname="should verify reporting-PurchaseOrder JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-PurchaseOrder should return a valid response from reporting-PurchaseOrder" time="0.009" classname="should return a valid response from reporting-PurchaseOrder">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\104-reporting-PurchaseOrder.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-PurchaseOrder should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-CustomerEstimate" timestamp="2026-04-17T04:03:19" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\105-reporting-CustomerEstimate.test.js" time="4.058" failures="1">
+    <testcase name="Testing RPC method: reporting-CustomerEstimate should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-CustomerEstimate should verify reporting-CustomerEstimate JSON-RPC method does exist" time="0.000" classname="should verify reporting-CustomerEstimate JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-CustomerEstimate should return a valid response from reporting-CustomerEstimate" time="0.006" classname="should return a valid response from reporting-CustomerEstimate">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\105-reporting-CustomerEstimate.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-CustomerEstimate should fail gracefully when params are invalid" time="0.008" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-parseString" timestamp="2026-04-17T04:03:23" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\106-reporting-parseString.test.js" time="4.041" failures="2">
+    <testcase name="Testing RPC method: reporting-parseString should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-parseString should verify reporting-parseString JSON-RPC method does exist" time="0.001" classname="should verify reporting-parseString JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-parseString should return a valid response from reporting-parseString" time="0.010" classname="should return a valid response from reporting-parseString">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\106-reporting-parseString.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-parseString should fail gracefully when params are invalid" time="0.006" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\106-reporting-parseString.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-getReportFileName" timestamp="2026-04-17T04:03:27" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\107-reporting-getReportFileName.test.js" time="4.055" failures="1">
+    <testcase name="Testing RPC method: reporting-getReportFileName should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-getReportFileName should verify reporting-getReportFileName JSON-RPC method does exist" time="0.000" classname="should verify reporting-getReportFileName JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-getReportFileName should return a valid response from reporting-getReportFileName" time="0.005" classname="should return a valid response from reporting-getReportFileName">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-getReportFileName should fail gracefully when params are invalid" time="0.007" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\107-reporting-getReportFileName.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-getReportRootFileName" timestamp="2026-04-17T04:03:31" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\108-reporting-getReportRootFileName.test.js" time="4.052" failures="1">
+    <testcase name="Testing RPC method: reporting-getReportRootFileName should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-getReportRootFileName should verify reporting-getReportRootFileName JSON-RPC method does exist" time="0.000" classname="should verify reporting-getReportRootFileName JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-getReportRootFileName should return a valid response from reporting-getReportRootFileName" time="0.009" classname="should return a valid response from reporting-getReportRootFileName">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\108-reporting-getReportRootFileName.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-getReportRootFileName should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-transform_xml_xslt" timestamp="2026-04-17T04:03:35" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\109-reporting-transform_xml_xslt.test.js" time="7.123" failures="1">
+    <testcase name="Testing RPC method: reporting-transform_xml_xslt should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-transform_xml_xslt should verify reporting-transform_xml_xslt JSON-RPC method does exist" time="0.001" classname="should verify reporting-transform_xml_xslt JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-transform_xml_xslt should return a valid response from reporting-transform_xml_xslt" time="3.075" classname="should return a valid response from reporting-transform_xml_xslt">
+      <failure message="Timeout of 3000ms exceeded. For async tests and hooks, ensure &quot;done()&quot; is called; if returning a Promise, ensure it resolves. (E:\bestbooks\packages\bestbooks-api\test\109-reporting-transform_xml_xslt.test.js)" type="Error"><![CDATA[Error: Timeout of 3000ms exceeded. For async tests and hooks, ensure "done()" is called; if returning a Promise, ensure it resolves. (E:\bestbooks\packages\bestbooks-api\test\109-reporting-transform_xml_xslt.test.js)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-transform_xml_xslt should fail gracefully when params are invalid" time="0.005" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: headers" timestamp="2026-04-17T04:03:42" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\11-headers.test.js" time="4.053" failures="1">
+    <testcase name="Testing RPC method: headers should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: headers should verify headers JSON-RPC method does exist" time="0.000" classname="should verify headers JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: headers should return a valid response from headers" time="0.006" classname="should return a valid response from headers">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\11-headers.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: headers should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-format" timestamp="2026-04-17T04:03:46" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\110-reporting-format.test.js" time="4.044" failures="1">
+    <testcase name="Testing RPC method: reporting-format should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-format should verify reporting-format JSON-RPC method does exist" time="0.000" classname="should verify reporting-format JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-format should return a valid response from reporting-format" time="0.006" classname="should return a valid response from reporting-format">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-format should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\110-reporting-format.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-array2xml" timestamp="2026-04-17T04:03:50" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\111-reporting-array2xml.test.js" time="5.429" failures="2">
+    <testcase name="Testing RPC method: reporting-array2xml should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-array2xml should verify reporting-array2xml JSON-RPC method does exist" time="0.000" classname="should verify reporting-array2xml JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-array2xml should return a valid response from reporting-array2xml" time="1.381" classname="should return a valid response from reporting-array2xml">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\111-reporting-array2xml.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-array2xml should fail gracefully when params are invalid" time="0.008" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\111-reporting-array2xml.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: receipt" timestamp="2026-04-17T04:03:56" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\112-receipt.test.js" time="4.032" failures="2">
+    <testcase name="Testing RPC method: receipt should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: receipt should verify receipt JSON-RPC method does exist" time="0.000" classname="should verify receipt JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: receipt should return a valid response from receipt" time="0.007" classname="should return a valid response from receipt">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\112-receipt.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: receipt should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\112-receipt.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: customer_estimate" timestamp="2026-04-17T04:04:00" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\12-customer_estimate.test.js" time="4.057" failures="1">
+    <testcase name="Testing RPC method: customer_estimate should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: customer_estimate should verify customer_estimate JSON-RPC method does exist" time="0.000" classname="should verify customer_estimate JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: customer_estimate should return a valid response from customer_estimate" time="0.006" classname="should return a valid response from customer_estimate">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\12-customer_estimate.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: customer_estimate should fail gracefully when params are invalid" time="0.005" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: customer_invoice" timestamp="2026-04-17T04:04:04" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\13-customer_invoice.test.js" time="4.099" failures="1">
+    <testcase name="Testing RPC method: customer_invoice should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: customer_invoice should verify customer_invoice JSON-RPC method does exist" time="0.000" classname="should verify customer_invoice JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: customer_invoice should return a valid response from customer_invoice" time="0.006" classname="should return a valid response from customer_invoice">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\13-customer_invoice.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: customer_invoice should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: vendor_new_purchase" timestamp="2026-04-17T04:04:08" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\14-vendor_new_purchase.test.js" time="4.047" failures="1">
+    <testcase name="Testing RPC method: vendor_new_purchase should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: vendor_new_purchase should verify vendor_new_purchase JSON-RPC method does exist" time="0.001" classname="should verify vendor_new_purchase JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: vendor_new_purchase should return a valid response from vendor_new_purchase" time="0.006" classname="should return a valid response from vendor_new_purchase">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\14-vendor_new_purchase.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: vendor_new_purchase should fail gracefully when params are invalid" time="0.006" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: vendor_update_purchase" timestamp="2026-04-17T04:04:12" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\15-vendor_update_purchase.test.js" time="4.047" failures="1">
+    <testcase name="Testing RPC method: vendor_update_purchase should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: vendor_update_purchase should verify vendor_update_purchase JSON-RPC method does exist" time="0.000" classname="should verify vendor_update_purchase JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: vendor_update_purchase should return a valid response from vendor_update_purchase" time="0.007" classname="should return a valid response from vendor_update_purchase">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\15-vendor_update_purchase.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: vendor_update_purchase should fail gracefully when params are invalid" time="0.003" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: createAccount" timestamp="2026-04-17T04:04:16" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\16-createAccount.test.js" time="4.115" failures="1">
+    <testcase name="Testing RPC method: createAccount should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: createAccount should verify createAccount JSON-RPC method does exist" time="0.000" classname="should verify createAccount JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: createAccount should return a valid response from createAccount" time="0.056" classname="should return a valid response from createAccount">
+    </testcase>
+    <testcase name="Testing RPC method: createAccount should fail gracefully when params are invalid" time="0.020" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\16-createAccount.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: getUsersByType" timestamp="2026-04-17T04:04:20" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\17-getUsersByType.test.js" time="4.057" failures="1">
+    <testcase name="Testing RPC method: getUsersByType should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: getUsersByType should verify getUsersByType JSON-RPC method does exist" time="0.001" classname="should verify getUsersByType JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: getUsersByType should return a valid response from getUsersByType" time="0.006" classname="should return a valid response from getUsersByType">
+    </testcase>
+    <testcase name="Testing RPC method: getUsersByType should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\17-getUsersByType.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: addCredit" timestamp="2026-04-17T04:04:24" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\18-addCredit.test.js" time="4.071" failures="1">
+    <testcase name="Testing RPC method: addCredit should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: addCredit should verify addCredit JSON-RPC method does exist" time="0.000" classname="should verify addCredit JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: addCredit should return a valid response from addCredit" time="0.006" classname="should return a valid response from addCredit">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\18-addCredit.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: addCredit should fail gracefully when params are invalid" time="0.013" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: addDebit" timestamp="2026-04-17T04:04:28" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\19-addDebit.test.js" time="4.106" failures="1">
+    <testcase name="Testing RPC method: addDebit should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: addDebit should verify addDebit JSON-RPC method does exist" time="0.000" classname="should verify addDebit JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: addDebit should return a valid response from addDebit" time="0.011" classname="should return a valid response from addDebit">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\19-addDebit.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: addDebit should fail gracefully when params are invalid" time="0.007" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: list" timestamp="2026-04-17T04:04:32" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\2-list.test.js" time="4.076" failures="1">
+    <testcase name="Testing RPC method: list should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: list should verify list JSON-RPC method does exist" time="0.000" classname="should verify list JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: list should return a valid response from list" time="0.007" classname="should return a valid response from list">
+    </testcase>
+    <testcase name="Testing RPC method: list should fail gracefully when params are invalid" time="0.006" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\2-list.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: getTransactions" timestamp="2026-04-17T04:04:36" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\20-getTransactions.test.js" time="4.061" failures="1">
+    <testcase name="Testing RPC method: getTransactions should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: getTransactions should verify getTransactions JSON-RPC method does exist" time="0.001" classname="should verify getTransactions JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: getTransactions should return a valid response from getTransactions" time="0.005" classname="should return a valid response from getTransactions">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\20-getTransactions.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: getTransactions should fail gracefully when params are invalid" time="0.005" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: addTransaction" timestamp="2026-04-17T04:04:40" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\21-addTransaction.test.js" time="4.050" failures="1">
+    <testcase name="Testing RPC method: addTransaction should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: addTransaction should verify addTransaction JSON-RPC method does exist" time="0.000" classname="should verify addTransaction JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: addTransaction should return a valid response from addTransaction" time="0.008" classname="should return a valid response from addTransaction">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\21-addTransaction.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: addTransaction should fail gracefully when params are invalid" time="0.005" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: editTransaction" timestamp="2026-04-17T04:04:45" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\22-editTransaction.test.js" time="4.055" failures="1">
+    <testcase name="Testing RPC method: editTransaction should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: editTransaction should verify editTransaction JSON-RPC method does exist" time="0.000" classname="should verify editTransaction JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: editTransaction should return a valid response from editTransaction" time="0.006" classname="should return a valid response from editTransaction">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\22-editTransaction.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: editTransaction should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: addJournalTransaction" timestamp="2026-04-17T04:04:49" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\23-addJournalTransaction.test.js" time="4.120" failures="1">
+    <testcase name="Testing RPC method: addJournalTransaction should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: addJournalTransaction should verify addJournalTransaction JSON-RPC method does exist" time="0.001" classname="should verify addJournalTransaction JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: addJournalTransaction should return a valid response from addJournalTransaction" time="0.041" classname="should return a valid response from addJournalTransaction">
+    </testcase>
+    <testcase name="Testing RPC method: addJournalTransaction should fail gracefully when params are invalid" time="0.035" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\23-addJournalTransaction.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: editJournalTransaction" timestamp="2026-04-17T04:04:53" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\24-editJournalTransaction.test.js" time="4.084" failures="1">
+    <testcase name="Testing RPC method: editJournalTransaction should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: editJournalTransaction should verify editJournalTransaction JSON-RPC method does exist" time="0.000" classname="should verify editJournalTransaction JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: editJournalTransaction should return a valid response from editJournalTransaction" time="0.039" classname="should return a valid response from editJournalTransaction">
+    </testcase>
+    <testcase name="Testing RPC method: editJournalTransaction should fail gracefully when params are invalid" time="0.013" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\24-editJournalTransaction.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: asset" timestamp="2026-04-17T04:04:57" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\25-asset.test.js" time="4.303" failures="1">
+    <testcase name="Testing RPC method: asset should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: asset should verify asset JSON-RPC method does exist" time="0.000" classname="should verify asset JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: asset should return a valid response from asset" time="0.127" classname="should return a valid response from asset">
+    </testcase>
+    <testcase name="Testing RPC method: asset should fail gracefully when params are invalid" time="0.134" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\25-asset.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: expense" timestamp="2026-04-17T04:05:01" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\26-expense.test.js" time="4.485" failures="1">
+    <testcase name="Testing RPC method: expense should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: expense should verify expense JSON-RPC method does exist" time="0.000" classname="should verify expense JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: expense should return a valid response from expense" time="0.313" classname="should return a valid response from expense">
+    </testcase>
+    <testcase name="Testing RPC method: expense should fail gracefully when params are invalid" time="0.127" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\26-expense.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: liability" timestamp="2026-04-17T04:05:06" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\27-liability.test.js" time="4.197" failures="1">
+    <testcase name="Testing RPC method: liability should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: liability should verify liability JSON-RPC method does exist" time="0.000" classname="should verify liability JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: liability should return a valid response from liability" time="0.095" classname="should return a valid response from liability">
+    </testcase>
+    <testcase name="Testing RPC method: liability should fail gracefully when params are invalid" time="0.073" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\27-liability.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: equity" timestamp="2026-04-17T04:05:10" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\28-equity.test.js" time="4.233" failures="1">
+    <testcase name="Testing RPC method: equity should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: equity should verify equity JSON-RPC method does exist" time="0.000" classname="should verify equity JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: equity should return a valid response from equity" time="0.107" classname="should return a valid response from equity">
+    </testcase>
+    <testcase name="Testing RPC method: equity should fail gracefully when params are invalid" time="0.082" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\28-equity.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: revenue" timestamp="2026-04-17T04:05:14" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\29-revenue.test.js" time="4.239" failures="1">
+    <testcase name="Testing RPC method: revenue should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: revenue should verify revenue JSON-RPC method does exist" time="0.000" classname="should verify revenue JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: revenue should return a valid response from revenue" time="0.104" classname="should return a valid response from revenue">
+    </testcase>
+    <testcase name="Testing RPC method: revenue should fail gracefully when params are invalid" time="0.085" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\29-revenue.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: version" timestamp="2026-04-17T04:05:18" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\3-version.test.js" time="4.044" failures="1">
+    <testcase name="Testing RPC method: version should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: version should verify version JSON-RPC method does exist" time="0.000" classname="should verify version JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: version should return a valid response from version" time="0.007" classname="should return a valid response from version">
+    </testcase>
+    <testcase name="Testing RPC method: version should fail gracefully when params are invalid" time="0.005" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\3-version.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: isJournalInbalance" timestamp="2026-04-17T04:05:22" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\30-isJournalInbalance.test.js" time="4.082" failures="1">
+    <testcase name="Testing RPC method: isJournalInbalance should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: isJournalInbalance should verify isJournalInbalance JSON-RPC method does exist" time="0.000" classname="should verify isJournalInbalance JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: isJournalInbalance should return a valid response from isJournalInbalance" time="0.029" classname="should return a valid response from isJournalInbalance">
+    </testcase>
+    <testcase name="Testing RPC method: isJournalInbalance should fail gracefully when params are invalid" time="0.014" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\30-isJournalInbalance.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: investment" timestamp="2026-04-17T04:05:26" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\31-investment.test.js" time="4.361" failures="1">
+    <testcase name="Testing RPC method: investment should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: investment should verify investment JSON-RPC method does exist" time="0.000" classname="should verify investment JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: investment should return a valid response from investment" time="0.151" classname="should return a valid response from investment">
+    </testcase>
+    <testcase name="Testing RPC method: investment should fail gracefully when params are invalid" time="0.179" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\31-investment.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: encumber" timestamp="2026-04-17T04:05:31" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\32-encumber.test.js" time="4.382" failures="1">
+    <testcase name="Testing RPC method: encumber should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: encumber should verify encumber JSON-RPC method does exist" time="0.000" classname="should verify encumber JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: encumber should return a valid response from encumber" time="0.168" classname="should return a valid response from encumber">
+    </testcase>
+    <testcase name="Testing RPC method: encumber should fail gracefully when params are invalid" time="0.181" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\32-encumber.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: bankfee" timestamp="2026-04-17T04:05:35" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\33-bankfee.test.js" time="4.362" failures="1">
+    <testcase name="Testing RPC method: bankfee should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: bankfee should verify bankfee JSON-RPC method does exist" time="0.001" classname="should verify bankfee JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: bankfee should return a valid response from bankfee" time="0.168" classname="should return a valid response from bankfee">
+    </testcase>
+    <testcase name="Testing RPC method: bankfee should fail gracefully when params are invalid" time="0.141" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\33-bankfee.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: loanPayment" timestamp="2026-04-17T04:05:39" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\34-loanPayment.test.js" time="4.508" failures="2">
+    <testcase name="Testing RPC method: loanPayment should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: loanPayment should verify loanPayment JSON-RPC method does exist" time="0.000" classname="should verify loanPayment JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: loanPayment should return a valid response from loanPayment" time="0.259" classname="should return a valid response from loanPayment">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\34-loanPayment.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: loanPayment should fail gracefully when params are invalid" time="0.221" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\34-loanPayment.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: payAssetsByCheck" timestamp="2026-04-17T04:05:44" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\35-payAssetsByCheck.test.js" time="4.555" failures="2">
+    <testcase name="Testing RPC method: payAssetsByCheck should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: payAssetsByCheck should verify payAssetsByCheck JSON-RPC method does exist" time="0.000" classname="should verify payAssetsByCheck JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: payAssetsByCheck should return a valid response from payAssetsByCheck" time="0.337" classname="should return a valid response from payAssetsByCheck">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\35-payAssetsByCheck.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: payAssetsByCheck should fail gracefully when params are invalid" time="0.182" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\35-payAssetsByCheck.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: payAssetsByCredit" timestamp="2026-04-17T04:05:49" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\36-payAssetsByCredit.test.js" time="4.388" failures="2">
+    <testcase name="Testing RPC method: payAssetsByCredit should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: payAssetsByCredit should verify payAssetsByCredit JSON-RPC method does exist" time="0.000" classname="should verify payAssetsByCredit JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: payAssetsByCredit should return a valid response from payAssetsByCredit" time="0.163" classname="should return a valid response from payAssetsByCredit">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\36-payAssetsByCredit.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: payAssetsByCredit should fail gracefully when params are invalid" time="0.180" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\36-payAssetsByCredit.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: payExpenseByCheck" timestamp="2026-04-17T04:05:53" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\37-payExpenseByCheck.test.js" time="4.379" failures="2">
+    <testcase name="Testing RPC method: payExpenseByCheck should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: payExpenseByCheck should verify payExpenseByCheck JSON-RPC method does exist" time="0.000" classname="should verify payExpenseByCheck JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: payExpenseByCheck should return a valid response from payExpenseByCheck" time="0.163" classname="should return a valid response from payExpenseByCheck">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\37-payExpenseByCheck.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: payExpenseByCheck should fail gracefully when params are invalid" time="0.183" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\37-payExpenseByCheck.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: payExpenseByCard" timestamp="2026-04-17T04:05:57" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\38-payExpenseByCard.test.js" time="4.377" failures="2">
+    <testcase name="Testing RPC method: payExpenseByCard should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: payExpenseByCard should verify payExpenseByCard JSON-RPC method does exist" time="0.000" classname="should verify payExpenseByCard JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: payExpenseByCard should return a valid response from payExpenseByCard" time="0.145" classname="should return a valid response from payExpenseByCard">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\38-payExpenseByCard.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: payExpenseByCard should fail gracefully when params are invalid" time="0.197" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\38-payExpenseByCard.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: cardPayment" timestamp="2026-04-17T04:06:02" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\39-cardPayment.test.js" time="4.376" failures="2">
+    <testcase name="Testing RPC method: cardPayment should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: cardPayment should verify cardPayment JSON-RPC method does exist" time="0.000" classname="should verify cardPayment JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: cardPayment should return a valid response from cardPayment" time="0.180" classname="should return a valid response from cardPayment">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\39-cardPayment.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: cardPayment should fail gracefully when params are invalid" time="0.142" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\39-cardPayment.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: chartofaccounts" timestamp="2026-04-17T04:06:06" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\4-chartofaccounts.test.js" time="4.142" failures="2">
+    <testcase name="Testing RPC method: chartofaccounts should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: chartofaccounts should verify chartofaccounts JSON-RPC method does exist" time="0.001" classname="should verify chartofaccounts JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: chartofaccounts should return a valid response from chartofaccounts" time="0.006" classname="should return a valid response from chartofaccounts">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\4-chartofaccounts.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: chartofaccounts should fail gracefully when params are invalid" time="0.095" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\4-chartofaccounts.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: cashPayment" timestamp="2026-04-17T04:06:10" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\40-cashPayment.test.js" time="4.346" failures="2">
+    <testcase name="Testing RPC method: cashPayment should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: cashPayment should verify cashPayment JSON-RPC method does exist" time="0.000" classname="should verify cashPayment JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: cashPayment should return a valid response from cashPayment" time="0.178" classname="should return a valid response from cashPayment">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\40-cashPayment.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: cashPayment should fail gracefully when params are invalid" time="0.129" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\40-cashPayment.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: salesCash" timestamp="2026-04-17T04:06:15" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\41-salesCash.test.js" time="4.437" failures="2">
+    <testcase name="Testing RPC method: salesCash should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: salesCash should verify salesCash JSON-RPC method does exist" time="0.001" classname="should verify salesCash JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: salesCash should return a valid response from salesCash" time="0.217" classname="should return a valid response from salesCash">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\41-salesCash.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: salesCash should fail gracefully when params are invalid" time="0.137" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\41-salesCash.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: salesCard" timestamp="2026-04-17T04:06:19" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\42-salesCard.test.js" time="4.348" failures="2">
+    <testcase name="Testing RPC method: salesCard should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: salesCard should verify salesCard JSON-RPC method does exist" time="0.001" classname="should verify salesCard JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: salesCard should return a valid response from salesCard" time="0.145" classname="should return a valid response from salesCard">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\42-salesCard.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: salesCard should fail gracefully when params are invalid" time="0.150" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\42-salesCard.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: salesViaPaypal" timestamp="2026-04-17T04:06:23" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\43-salesViaPaypal.test.js" time="4.472" failures="2">
+    <testcase name="Testing RPC method: salesViaPaypal should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: salesViaPaypal should verify salesViaPaypal JSON-RPC method does exist" time="0.000" classname="should verify salesViaPaypal JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: salesViaPaypal should return a valid response from salesViaPaypal" time="0.245" classname="should return a valid response from salesViaPaypal">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\43-salesViaPaypal.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: salesViaPaypal should fail gracefully when params are invalid" time="0.195" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\43-salesViaPaypal.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: accountsReceivablePayment" timestamp="2026-04-17T04:06:28" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\44-accountsReceivablePayment.test.js" time="4.352" failures="2">
+    <testcase name="Testing RPC method: accountsReceivablePayment should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: accountsReceivablePayment should verify accountsReceivablePayment JSON-RPC method does exist" time="0.000" classname="should verify accountsReceivablePayment JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: accountsReceivablePayment should return a valid response from accountsReceivablePayment" time="0.165" classname="should return a valid response from accountsReceivablePayment">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\44-accountsReceivablePayment.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: accountsReceivablePayment should fail gracefully when params are invalid" time="0.151" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\44-accountsReceivablePayment.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: distribution" timestamp="2026-04-17T04:06:32" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\45-distribution.test.js" time="4.350" failures="2">
+    <testcase name="Testing RPC method: distribution should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: distribution should verify distribution JSON-RPC method does exist" time="0.000" classname="should verify distribution JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: distribution should return a valid response from distribution" time="0.131" classname="should return a valid response from distribution">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\45-distribution.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: distribution should fail gracefully when params are invalid" time="0.169" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\45-distribution.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: cogs" timestamp="2026-04-17T04:06:37" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\46-cogs.test.js" time="4.472" failures="1">
+    <testcase name="Testing RPC method: cogs should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: cogs should verify cogs JSON-RPC method does exist" time="0.000" classname="should verify cogs JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: cogs should return a valid response from cogs" time="0.197" classname="should return a valid response from cogs">
+    </testcase>
+    <testcase name="Testing RPC method: cogs should fail gracefully when params are invalid" time="0.238" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\46-cogs.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: unearnedRevenue" timestamp="2026-04-17T04:06:41" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\47-unearnedRevenue.test.js" time="4.370" failures="2">
+    <testcase name="Testing RPC method: unearnedRevenue should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: unearnedRevenue should verify unearnedRevenue JSON-RPC method does exist" time="0.001" classname="should verify unearnedRevenue JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: unearnedRevenue should return a valid response from unearnedRevenue" time="0.146" classname="should return a valid response from unearnedRevenue">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\47-unearnedRevenue.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: unearnedRevenue should fail gracefully when params are invalid" time="0.196" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\47-unearnedRevenue.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: badDebt" timestamp="2026-04-17T04:06:45" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\48-badDebt.test.js" time="4.368" failures="2">
+    <testcase name="Testing RPC method: badDebt should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: badDebt should verify badDebt JSON-RPC method does exist" time="0.000" classname="should verify badDebt JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: badDebt should return a valid response from badDebt" time="0.166" classname="should return a valid response from badDebt">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\48-badDebt.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: badDebt should fail gracefully when params are invalid" time="0.167" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\48-badDebt.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: accruedIncome" timestamp="2026-04-17T04:06:50" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\49-accruedIncome.test.js" time="4.347" failures="2">
+    <testcase name="Testing RPC method: accruedIncome should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: accruedIncome should verify accruedIncome JSON-RPC method does exist" time="0.000" classname="should verify accruedIncome JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: accruedIncome should return a valid response from accruedIncome" time="0.150" classname="should return a valid response from accruedIncome">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\49-accruedIncome.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: accruedIncome should fail gracefully when params are invalid" time="0.167" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\49-accruedIncome.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: account_types" timestamp="2026-04-17T04:06:54" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\5-account_types.test.js" time="4.045" failures="1">
+    <testcase name="Testing RPC method: account_types should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: account_types should verify account_types JSON-RPC method does exist" time="0.000" classname="should verify account_types JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: account_types should return a valid response from account_types" time="0.005" classname="should return a valid response from account_types">
+    </testcase>
+    <testcase name="Testing RPC method: account_types should fail gracefully when params are invalid" time="0.003" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\5-account_types.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: accruedIncomePayment" timestamp="2026-04-17T04:06:58" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\50-accruedIncomePayment.test.js" time="4.352" failures="2">
+    <testcase name="Testing RPC method: accruedIncomePayment should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: accruedIncomePayment should verify accruedIncomePayment JSON-RPC method does exist" time="0.000" classname="should verify accruedIncomePayment JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: accruedIncomePayment should return a valid response from accruedIncomePayment" time="0.150" classname="should return a valid response from accruedIncomePayment">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\50-accruedIncomePayment.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: accruedIncomePayment should fail gracefully when params are invalid" time="0.167" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\50-accruedIncomePayment.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: accruedExpense" timestamp="2026-04-17T04:07:02" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\51-accruedExpense.test.js" time="4.396" failures="2">
+    <testcase name="Testing RPC method: accruedExpense should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: accruedExpense should verify accruedExpense JSON-RPC method does exist" time="0.000" classname="should verify accruedExpense JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: accruedExpense should return a valid response from accruedExpense" time="0.179" classname="should return a valid response from accruedExpense">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\51-accruedExpense.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: accruedExpense should fail gracefully when params are invalid" time="0.182" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\51-accruedExpense.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: dividendDeclared" timestamp="2026-04-17T04:07:07" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\52-dividendDeclared.test.js" time="4.383" failures="2">
+    <testcase name="Testing RPC method: dividendDeclared should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: dividendDeclared should verify dividendDeclared JSON-RPC method does exist" time="0.000" classname="should verify dividendDeclared JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: dividendDeclared should return a valid response from dividendDeclared" time="0.156" classname="should return a valid response from dividendDeclared">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\52-dividendDeclared.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: dividendDeclared should fail gracefully when params are invalid" time="0.170" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\52-dividendDeclared.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: dividendPaid" timestamp="2026-04-17T04:07:11" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\53-dividendPaid.test.js" time="4.356" failures="2">
+    <testcase name="Testing RPC method: dividendPaid should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: dividendPaid should verify dividendPaid JSON-RPC method does exist" time="0.000" classname="should verify dividendPaid JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: dividendPaid should return a valid response from dividendPaid" time="0.171" classname="should return a valid response from dividendPaid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\53-dividendPaid.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: dividendPaid should fail gracefully when params are invalid" time="0.157" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\53-dividendPaid.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: securityDepositReceived" timestamp="2026-04-17T04:07:16" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\54-securityDepositReceived.test.js" time="4.450" failures="2">
+    <testcase name="Testing RPC method: securityDepositReceived should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: securityDepositReceived should verify securityDepositReceived JSON-RPC method does exist" time="0.000" classname="should verify securityDepositReceived JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: securityDepositReceived should return a valid response from securityDepositReceived" time="0.228" classname="should return a valid response from securityDepositReceived">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\54-securityDepositReceived.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: securityDepositReceived should fail gracefully when params are invalid" time="0.190" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\54-securityDepositReceived.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: securityDepositPaid" timestamp="2026-04-17T04:07:20" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\55-securityDepositPaid.test.js" time="4.355" failures="2">
+    <testcase name="Testing RPC method: securityDepositPaid should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: securityDepositPaid should verify securityDepositPaid JSON-RPC method does exist" time="0.000" classname="should verify securityDepositPaid JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: securityDepositPaid should return a valid response from securityDepositPaid" time="0.157" classname="should return a valid response from securityDepositPaid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\55-securityDepositPaid.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: securityDepositPaid should fail gracefully when params are invalid" time="0.173" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\55-securityDepositPaid.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: deferredRevenue" timestamp="2026-04-17T04:07:24" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\56-deferredRevenue.test.js" time="4.406" failures="2">
+    <testcase name="Testing RPC method: deferredRevenue should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: deferredRevenue should verify deferredRevenue JSON-RPC method does exist" time="0.000" classname="should verify deferredRevenue JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: deferredRevenue should return a valid response from deferredRevenue" time="0.215" classname="should return a valid response from deferredRevenue">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\56-deferredRevenue.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: deferredRevenue should fail gracefully when params are invalid" time="0.154" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\56-deferredRevenue.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: recognizeDeferredRevenue" timestamp="2026-04-17T04:07:29" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\57-recognizeDeferredRevenue.test.js" time="4.353" failures="2">
+    <testcase name="Testing RPC method: recognizeDeferredRevenue should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: recognizeDeferredRevenue should verify recognizeDeferredRevenue JSON-RPC method does exist" time="0.000" classname="should verify recognizeDeferredRevenue JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: recognizeDeferredRevenue should return a valid response from recognizeDeferredRevenue" time="0.157" classname="should return a valid response from recognizeDeferredRevenue">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\57-recognizeDeferredRevenue.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: recognizeDeferredRevenue should fail gracefully when params are invalid" time="0.163" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\57-recognizeDeferredRevenue.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: deferredExpense" timestamp="2026-04-17T04:07:33" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\58-deferredExpense.test.js" time="4.344" failures="2">
+    <testcase name="Testing RPC method: deferredExpense should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: deferredExpense should verify deferredExpense JSON-RPC method does exist" time="0.000" classname="should verify deferredExpense JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: deferredExpense should return a valid response from deferredExpense" time="0.142" classname="should return a valid response from deferredExpense">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\58-deferredExpense.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: deferredExpense should fail gracefully when params are invalid" time="0.173" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\58-deferredExpense.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: recognizeDeferredExpense" timestamp="2026-04-17T04:07:38" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\59-recognizeDeferredExpense.test.js" time="4.435" failures="2">
+    <testcase name="Testing RPC method: recognizeDeferredExpense should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: recognizeDeferredExpense should verify recognizeDeferredExpense JSON-RPC method does exist" time="0.000" classname="should verify recognizeDeferredExpense JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: recognizeDeferredExpense should return a valid response from recognizeDeferredExpense" time="0.204" classname="should return a valid response from recognizeDeferredExpense">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\59-recognizeDeferredExpense.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: recognizeDeferredExpense should fail gracefully when params are invalid" time="0.190" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\59-recognizeDeferredExpense.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: debit" timestamp="2026-04-17T04:07:42" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\6-debit.test.js" time="4.046" failures="1">
+    <testcase name="Testing RPC method: debit should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: debit should verify debit JSON-RPC method does exist" time="0.000" classname="should verify debit JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: debit should return a valid response from debit" time="0.006" classname="should return a valid response from debit">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\6-debit.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: debit should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: prepaidSubscriptions" timestamp="2026-04-17T04:07:46" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\60-prepaidSubscriptions.test.js" time="4.062" failures="2">
+    <testcase name="Testing RPC method: prepaidSubscriptions should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: prepaidSubscriptions should verify prepaidSubscriptions JSON-RPC method does exist" time="0.000" classname="should verify prepaidSubscriptions JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: prepaidSubscriptions should return a valid response from prepaidSubscriptions" time="0.016" classname="should return a valid response from prepaidSubscriptions">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\60-prepaidSubscriptions.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: prepaidSubscriptions should fail gracefully when params are invalid" time="0.012" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\60-prepaidSubscriptions.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: recognizePrepaidSubscription" timestamp="2026-04-17T04:07:50" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\61-recognizePrepaidSubscription.test.js" time="4.072" failures="2">
+    <testcase name="Testing RPC method: recognizePrepaidSubscription should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: recognizePrepaidSubscription should verify recognizePrepaidSubscription JSON-RPC method does exist" time="0.000" classname="should verify recognizePrepaidSubscription JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: recognizePrepaidSubscription should return a valid response from recognizePrepaidSubscription" time="0.011" classname="should return a valid response from recognizePrepaidSubscription">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\61-recognizePrepaidSubscription.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: recognizePrepaidSubscription should fail gracefully when params are invalid" time="0.010" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\61-recognizePrepaidSubscription.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: paidInCapitalStock" timestamp="2026-04-17T04:07:54" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\62-paidInCapitalStock.test.js" time="4.347" failures="2">
+    <testcase name="Testing RPC method: paidInCapitalStock should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: paidInCapitalStock should verify paidInCapitalStock JSON-RPC method does exist" time="0.000" classname="should verify paidInCapitalStock JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: paidInCapitalStock should return a valid response from paidInCapitalStock" time="0.179" classname="should return a valid response from paidInCapitalStock">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\62-paidInCapitalStock.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: paidInCapitalStock should fail gracefully when params are invalid" time="0.134" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\62-paidInCapitalStock.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: stockDividend" timestamp="2026-04-17T04:07:58" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\63-stockDividend.test.js" time="4.319" failures="2">
+    <testcase name="Testing RPC method: stockDividend should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: stockDividend should verify stockDividend JSON-RPC method does exist" time="0.001" classname="should verify stockDividend JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: stockDividend should return a valid response from stockDividend" time="0.162" classname="should return a valid response from stockDividend">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\63-stockDividend.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: stockDividend should fail gracefully when params are invalid" time="0.122" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\63-stockDividend.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: cashDividendDeclared" timestamp="2026-04-17T04:08:03" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\64-cashDividendDeclared.test.js" time="4.416" failures="2">
+    <testcase name="Testing RPC method: cashDividendDeclared should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: cashDividendDeclared should verify cashDividendDeclared JSON-RPC method does exist" time="0.000" classname="should verify cashDividendDeclared JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: cashDividendDeclared should return a valid response from cashDividendDeclared" time="0.181" classname="should return a valid response from cashDividendDeclared">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\64-cashDividendDeclared.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: cashDividendDeclared should fail gracefully when params are invalid" time="0.194" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\64-cashDividendDeclared.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: cashDividendPayable" timestamp="2026-04-17T04:08:07" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\65-cashDividendPayable.test.js" time="4.103" failures="2">
+    <testcase name="Testing RPC method: cashDividendPayable should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: cashDividendPayable should verify cashDividendPayable JSON-RPC method does exist" time="0.000" classname="should verify cashDividendPayable JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: cashDividendPayable should return a valid response from cashDividendPayable" time="0.044" classname="should return a valid response from cashDividendPayable">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\65-cashDividendPayable.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: cashDividendPayable should fail gracefully when params are invalid" time="0.043" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\65-cashDividendPayable.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: stocksIssuedOtherThanCash" timestamp="2026-04-17T04:08:11" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\66-stocksIssuedOtherThanCash.test.js" time="4.379" failures="2">
+    <testcase name="Testing RPC method: stocksIssuedOtherThanCash should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: stocksIssuedOtherThanCash should verify stocksIssuedOtherThanCash JSON-RPC method does exist" time="0.000" classname="should verify stocksIssuedOtherThanCash JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: stocksIssuedOtherThanCash should return a valid response from stocksIssuedOtherThanCash" time="0.142" classname="should return a valid response from stocksIssuedOtherThanCash">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\66-stocksIssuedOtherThanCash.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: stocksIssuedOtherThanCash should fail gracefully when params are invalid" time="0.198" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\66-stocksIssuedOtherThanCash.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: workingHours" timestamp="2026-04-17T04:08:16" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\67-workingHours.test.js" time="4.053" failures="1">
+    <testcase name="Testing RPC method: workingHours should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: workingHours should verify workingHours JSON-RPC method does exist" time="0.000" classname="should verify workingHours JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: workingHours should return a valid response from workingHours" time="0.007" classname="should return a valid response from workingHours">
+    </testcase>
+    <testcase name="Testing RPC method: workingHours should fail gracefully when params are invalid" time="0.003" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\67-workingHours.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: payrollPayable" timestamp="2026-04-17T04:08:20" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\68-payrollPayable.test.js" time="4.367" failures="2">
+    <testcase name="Testing RPC method: payrollPayable should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: payrollPayable should verify payrollPayable JSON-RPC method does exist" time="0.000" classname="should verify payrollPayable JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: payrollPayable should return a valid response from payrollPayable" time="0.161" classname="should return a valid response from payrollPayable">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\68-payrollPayable.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: payrollPayable should fail gracefully when params are invalid" time="0.160" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\68-payrollPayable.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: accruedInterest" timestamp="2026-04-17T04:08:24" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\69-accruedInterest.test.js" time="4.379" failures="2">
+    <testcase name="Testing RPC method: accruedInterest should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: accruedInterest should verify accruedInterest JSON-RPC method does exist" time="0.000" classname="should verify accruedInterest JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: accruedInterest should return a valid response from accruedInterest" time="0.170" classname="should return a valid response from accruedInterest">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\69-accruedInterest.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: accruedInterest should fail gracefully when params are invalid" time="0.173" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\69-accruedInterest.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: credit" timestamp="2026-04-17T04:08:29" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\7-credit.test.js" time="4.041" failures="1">
+    <testcase name="Testing RPC method: credit should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: credit should verify credit JSON-RPC method does exist" time="0.000" classname="should verify credit JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: credit should return a valid response from credit" time="0.006" classname="should return a valid response from credit">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\7-credit.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: credit should fail gracefully when params are invalid" time="0.003" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: interestExpense" timestamp="2026-04-17T04:08:33" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\70-interestExpense.test.js" time="4.315" failures="2">
+    <testcase name="Testing RPC method: interestExpense should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: interestExpense should verify interestExpense JSON-RPC method does exist" time="0.000" classname="should verify interestExpense JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: interestExpense should return a valid response from interestExpense" time="0.136" classname="should return a valid response from interestExpense">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\70-interestExpense.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: interestExpense should fail gracefully when params are invalid" time="0.130" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\70-interestExpense.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: bondsIssuedWOAccruedInterest" timestamp="2026-04-17T04:08:37" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\71-bondsIssuedWOAccruedInterest.test.js" time="4.343" failures="2">
+    <testcase name="Testing RPC method: bondsIssuedWOAccruedInterest should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: bondsIssuedWOAccruedInterest should verify bondsIssuedWOAccruedInterest JSON-RPC method does exist" time="0.000" classname="should verify bondsIssuedWOAccruedInterest JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: bondsIssuedWOAccruedInterest should return a valid response from bondsIssuedWOAccruedInterest" time="0.140" classname="should return a valid response from bondsIssuedWOAccruedInterest">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\71-bondsIssuedWOAccruedInterest.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: bondsIssuedWOAccruedInterest should fail gracefully when params are invalid" time="0.163" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\71-bondsIssuedWOAccruedInterest.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: bondsIssuedWithAccruedInteres" timestamp="2026-04-17T04:08:41" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\72-bondsIssuedWithAccruedInteres.test.js" time="4.049" failures="1">
+    <testcase name="Testing RPC method: bondsIssuedWithAccruedInteres should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: bondsIssuedWithAccruedInteres should verify bondsIssuedWithAccruedInteres JSON-RPC method does exist" time="0.000" classname="should verify bondsIssuedWithAccruedInteres JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: bondsIssuedWithAccruedInteres should return a valid response from bondsIssuedWithAccruedInteres" time="0.006" classname="should return a valid response from bondsIssuedWithAccruedInteres">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\72-bondsIssuedWithAccruedInteres.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: bondsIssuedWithAccruedInteres should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: bondPremium" timestamp="2026-04-17T04:08:45" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\73-bondPremium.test.js" time="4.481" failures="2">
+    <testcase name="Testing RPC method: bondPremium should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: bondPremium should verify bondPremium JSON-RPC method does exist" time="0.000" classname="should verify bondPremium JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: bondPremium should return a valid response from bondPremium" time="0.222" classname="should return a valid response from bondPremium">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\73-bondPremium.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: bondPremium should fail gracefully when params are invalid" time="0.228" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\73-bondPremium.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: bondPremiumInterestPayment" timestamp="2026-04-17T04:08:50" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\74-bondPremiumInterestPayment.test.js" time="4.363" failures="2">
+    <testcase name="Testing RPC method: bondPremiumInterestPayment should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: bondPremiumInterestPayment should verify bondPremiumInterestPayment JSON-RPC method does exist" time="0.000" classname="should verify bondPremiumInterestPayment JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: bondPremiumInterestPayment should return a valid response from bondPremiumInterestPayment" time="0.153" classname="should return a valid response from bondPremiumInterestPayment">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\74-bondPremiumInterestPayment.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: bondPremiumInterestPayment should fail gracefully when params are invalid" time="0.148" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\74-bondPremiumInterestPayment.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: bondDiscount" timestamp="2026-04-17T04:08:54" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\75-bondDiscount.test.js" time="4.510" failures="2">
+    <testcase name="Testing RPC method: bondDiscount should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: bondDiscount should verify bondDiscount JSON-RPC method does exist" time="0.001" classname="should verify bondDiscount JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: bondDiscount should return a valid response from bondDiscount" time="0.204" classname="should return a valid response from bondDiscount">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\75-bondDiscount.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: bondDiscount should fail gracefully when params are invalid" time="0.256" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\75-bondDiscount.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: initializeEquity" timestamp="2026-04-17T04:08:59" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\76-initializeEquity.test.js" time="4.092" failures="2">
+    <testcase name="Testing RPC method: initializeEquity should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: initializeEquity should verify initializeEquity JSON-RPC method does exist" time="0.001" classname="should verify initializeEquity JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: initializeEquity should return a valid response from initializeEquity" time="0.024" classname="should return a valid response from initializeEquity">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\76-initializeEquity.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: initializeEquity should fail gracefully when params are invalid" time="0.022" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\76-initializeEquity.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: commissionPayable" timestamp="2026-04-17T04:09:03" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\77-commissionPayable.test.js" time="4.344" failures="2">
+    <testcase name="Testing RPC method: commissionPayable should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: commissionPayable should verify commissionPayable JSON-RPC method does exist" time="0.000" classname="should verify commissionPayable JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: commissionPayable should return a valid response from commissionPayable" time="0.140" classname="should return a valid response from commissionPayable">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\77-commissionPayable.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: commissionPayable should fail gracefully when params are invalid" time="0.151" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\77-commissionPayable.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: commissionPaid" timestamp="2026-04-17T04:09:07" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\78-commissionPaid.test.js" time="4.481" failures="2">
+    <testcase name="Testing RPC method: commissionPaid should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: commissionPaid should verify commissionPaid JSON-RPC method does exist" time="0.000" classname="should verify commissionPaid JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: commissionPaid should return a valid response from commissionPaid" time="0.193" classname="should return a valid response from commissionPaid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\78-commissionPaid.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: commissionPaid should fail gracefully when params are invalid" time="0.250" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\78-commissionPaid.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: allocateFundingAccount" timestamp="2026-04-17T04:09:12" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\79-allocateFundingAccount.test.js" time="4.482" failures="2">
+    <testcase name="Testing RPC method: allocateFundingAccount should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: allocateFundingAccount should verify allocateFundingAccount JSON-RPC method does exist" time="0.000" classname="should verify allocateFundingAccount JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: allocateFundingAccount should return a valid response from allocateFundingAccount" time="0.190" classname="should return a valid response from allocateFundingAccount">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\79-allocateFundingAccount.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: allocateFundingAccount should fail gracefully when params are invalid" time="0.233" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\79-allocateFundingAccount.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: balance" timestamp="2026-04-17T04:09:16" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\8-balance.test.js" time="4.096" failures="1">
+    <testcase name="Testing RPC method: balance should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: balance should verify balance JSON-RPC method does exist" time="0.000" classname="should verify balance JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: balance should return a valid response from balance" time="0.028" classname="should return a valid response from balance">
+    </testcase>
+    <testcase name="Testing RPC method: balance should fail gracefully when params are invalid" time="0.021" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\8-balance.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: spendFundingAccount" timestamp="2026-04-17T04:09:20" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\80-spendFundingAccount.test.js" time="4.506" failures="2">
+    <testcase name="Testing RPC method: spendFundingAccount should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: spendFundingAccount should verify spendFundingAccount JSON-RPC method does exist" time="0.000" classname="should verify spendFundingAccount JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: spendFundingAccount should return a valid response from spendFundingAccount" time="0.221" classname="should return a valid response from spendFundingAccount">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\80-spendFundingAccount.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: spendFundingAccount should fail gracefully when params are invalid" time="0.249" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\80-spendFundingAccount.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: softwareLicense" timestamp="2026-04-17T04:09:25" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\81-softwareLicense.test.js" time="4.809" failures="1">
+    <testcase name="Testing RPC method: softwareLicense should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: softwareLicense should verify softwareLicense JSON-RPC method does exist" time="0.000" classname="should verify softwareLicense JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: softwareLicense should return a valid response from softwareLicense" time="0.457" classname="should return a valid response from softwareLicense">
+    </testcase>
+    <testcase name="Testing RPC method: softwareLicense should fail gracefully when params are invalid" time="0.317" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\81-softwareLicense.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: exchangeCryptocurrencyToUSD" timestamp="2026-04-17T04:09:29" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\82-exchangeCryptocurrencyToUSD.test.js" time="4.555" failures="2">
+    <testcase name="Testing RPC method: exchangeCryptocurrencyToUSD should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: exchangeCryptocurrencyToUSD should verify exchangeCryptocurrencyToUSD JSON-RPC method does exist" time="0.000" classname="should verify exchangeCryptocurrencyToUSD JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: exchangeCryptocurrencyToUSD should return a valid response from exchangeCryptocurrencyToUSD" time="0.246" classname="should return a valid response from exchangeCryptocurrencyToUSD">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\82-exchangeCryptocurrencyToUSD.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: exchangeCryptocurrencyToUSD should fail gracefully when params are invalid" time="0.271" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\82-exchangeCryptocurrencyToUSD.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: exchangeUSDToCryptocurrency" timestamp="2026-04-17T04:09:34" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\83-exchangeUSDToCryptocurrency.test.js" time="4.477" failures="2">
+    <testcase name="Testing RPC method: exchangeUSDToCryptocurrency should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: exchangeUSDToCryptocurrency should verify exchangeUSDToCryptocurrency JSON-RPC method does exist" time="0.000" classname="should verify exchangeUSDToCryptocurrency JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: exchangeUSDToCryptocurrency should return a valid response from exchangeUSDToCryptocurrency" time="0.224" classname="should return a valid response from exchangeUSDToCryptocurrency">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\83-exchangeUSDToCryptocurrency.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: exchangeUSDToCryptocurrency should fail gracefully when params are invalid" time="0.217" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\83-exchangeUSDToCryptocurrency.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: googleAdsenseEarning" timestamp="2026-04-17T04:09:38" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\84-googleAdsenseEarning.test.js" time="4.236" failures="2">
+    <testcase name="Testing RPC method: googleAdsenseEarning should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsenseEarning should verify googleAdsenseEarning JSON-RPC method does exist" time="0.000" classname="should verify googleAdsenseEarning JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsenseEarning should return a valid response from googleAdsenseEarning" time="0.100" classname="should return a valid response from googleAdsenseEarning">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\84-googleAdsenseEarning.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsenseEarning should fail gracefully when params are invalid" time="0.086" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\84-googleAdsenseEarning.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: googleAdsensePayout" timestamp="2026-04-17T04:09:43" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\85-googleAdsensePayout.test.js" time="4.350" failures="2">
+    <testcase name="Testing RPC method: googleAdsensePayout should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsensePayout should verify googleAdsensePayout JSON-RPC method does exist" time="0.001" classname="should verify googleAdsensePayout JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsensePayout should return a valid response from googleAdsensePayout" time="0.176" classname="should return a valid response from googleAdsensePayout">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\85-googleAdsensePayout.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsensePayout should fail gracefully when params are invalid" time="0.143" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\85-googleAdsensePayout.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: googleAdsenseReceivePayout" timestamp="2026-04-17T04:09:47" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\86-googleAdsenseReceivePayout.test.js" time="4.380" failures="2">
+    <testcase name="Testing RPC method: googleAdsenseReceivePayout should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsenseReceivePayout should verify googleAdsenseReceivePayout JSON-RPC method does exist" time="0.000" classname="should verify googleAdsenseReceivePayout JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsenseReceivePayout should return a valid response from googleAdsenseReceivePayout" time="0.176" classname="should return a valid response from googleAdsenseReceivePayout">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\86-googleAdsenseReceivePayout.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: googleAdsenseReceivePayout should fail gracefully when params are invalid" time="0.167" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\86-googleAdsenseReceivePayout.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: addFundsToPostageDebitAccount" timestamp="2026-04-17T04:09:51" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\87-addFundsToPostageDebitAccount.test.js" time="4.290" failures="1">
+    <testcase name="Testing RPC method: addFundsToPostageDebitAccount should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: addFundsToPostageDebitAccount should verify addFundsToPostageDebitAccount JSON-RPC method does exist" time="0.000" classname="should verify addFundsToPostageDebitAccount JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: addFundsToPostageDebitAccount should return a valid response from addFundsToPostageDebitAccount" time="0.145" classname="should return a valid response from addFundsToPostageDebitAccount">
+    </testcase>
+    <testcase name="Testing RPC method: addFundsToPostageDebitAccount should fail gracefully when params are invalid" time="0.101" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\87-addFundsToPostageDebitAccount.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: postageExpense" timestamp="2026-04-17T04:09:56" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\88-postageExpense.test.js" time="4.367" failures="1">
+    <testcase name="Testing RPC method: postageExpense should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: postageExpense should verify postageExpense JSON-RPC method does exist" time="0.000" classname="should verify postageExpense JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: postageExpense should return a valid response from postageExpense" time="0.171" classname="should return a valid response from postageExpense">
+    </testcase>
+    <testcase name="Testing RPC method: postageExpense should fail gracefully when params are invalid" time="0.157" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\88-postageExpense.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: mailer-start_smtp_server" timestamp="2026-04-17T04:10:00" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\89-mailer-start_smtp_server.test.js" time="4.115" failures="1">
+    <testcase name="Testing RPC method: mailer-start_smtp_server should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-start_smtp_server should verify mailer-start_smtp_server JSON-RPC method does exist" time="0.000" classname="should verify mailer-start_smtp_server JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-start_smtp_server should return a valid response from mailer-start_smtp_server" time="0.066" classname="should return a valid response from mailer-start_smtp_server">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-start_smtp_server should fail gracefully when params are invalid" time="0.007" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\89-mailer-start_smtp_server.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: add" timestamp="2026-04-17T04:10:04" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\9-add.test.js" time="4.054" failures="1">
+    <testcase name="Testing RPC method: add should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: add should verify add JSON-RPC method does exist" time="0.001" classname="should verify add JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: add should return a valid response from add" time="0.008" classname="should return a valid response from add">
+    </testcase>
+    <testcase name="Testing RPC method: add should fail gracefully when params are invalid" time="0.004" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\9-add.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: mailer-base64_encode" timestamp="2026-04-17T04:10:08" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\90-mailer-base64_encode.test.js" time="4.082" failures="1">
+    <testcase name="Testing RPC method: mailer-base64_encode should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-base64_encode should verify mailer-base64_encode JSON-RPC method does exist" time="0.000" classname="should verify mailer-base64_encode JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-base64_encode should return a valid response from mailer-base64_encode" time="0.033" classname="should return a valid response from mailer-base64_encode">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-base64_encode should fail gracefully when params are invalid" time="0.005" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\90-mailer-base64_encode.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: mailer-base64_decode" timestamp="2026-04-17T04:10:12" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\91-mailer-base64_decode.test.js" time="4.066" failures="2">
+    <testcase name="Testing RPC method: mailer-base64_decode should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-base64_decode should verify mailer-base64_decode JSON-RPC method does exist" time="0.001" classname="should verify mailer-base64_decode JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-base64_decode should return a valid response from mailer-base64_decode" time="0.007" classname="should return a valid response from mailer-base64_decode">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\91-mailer-base64_decode.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: mailer-base64_decode should fail gracefully when params are invalid" time="0.010" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\91-mailer-base64_decode.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: mailer-SendEMail" timestamp="2026-04-17T04:10:16" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\92-mailer-SendEMail.test.js" time="4.055" failures="1">
+    <testcase name="Testing RPC method: mailer-SendEMail should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-SendEMail should verify mailer-SendEMail JSON-RPC method does exist" time="0.000" classname="should verify mailer-SendEMail JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-SendEMail should return a valid response from mailer-SendEMail" time="0.005" classname="should return a valid response from mailer-SendEMail">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\92-mailer-SendEMail.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: mailer-SendEMail should fail gracefully when params are invalid" time="0.003" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: mailer-SaveToDatabase" timestamp="2026-04-17T04:10:20" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\93-mailer-SaveToDatabase.test.js" time="3.064" failures="2">
+    <testcase name="Testing RPC method: mailer-SaveToDatabase should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-SaveToDatabase should verify mailer-SaveToDatabase JSON-RPC method does exist" time="0.001" classname="should verify mailer-SaveToDatabase JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-SaveToDatabase should return a valid response from mailer-SaveToDatabase" time="0.010" classname="should return a valid response from mailer-SaveToDatabase">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\93-mailer-SaveToDatabase.test.js:53:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: mailer-SaveToDatabase &quot;before each&quot; hook for &quot;should fail gracefully when params are invalid&quot;" time="0.014" classname="&quot;before each&quot; hook for &quot;should fail gracefully when params are invalid&quot;">
+      <failure message="Error: SQLITE_CONSTRAINT: CHECK constraint failed: location IN (&apos;inbox&apos;,&apos;outbox&apos;,&apos;sent&apos;,&apos;trash&apos;)" type="Error"><![CDATA[Error: Error: SQLITE_CONSTRAINT: CHECK constraint failed: location IN ('inbox','outbox','sent','trash')
+    at Statement.<anonymous> (node_modules\@pingleware\bestbooks-core\lib\src\model.js:99:27)
+    at Statement.replacement (node_modules\sqlite3\lib\trace.js:25:27)
+    at Statement.replacement (node_modules\sqlite3\lib\trace.js:25:27)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: mailer-ReadFromDatabas" timestamp="2026-04-17T04:10:24" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\94-mailer-ReadFromDatabas.test.js" time="4.045" failures="3">
+    <testcase name="Testing RPC method: mailer-SaveToDatabase &quot;before each&quot; hook for &quot;should fail gracefully when params are invalid&quot;" time="0.014" classname="&quot;before each&quot; hook for &quot;should fail gracefully when params are invalid&quot;">
+      <failure message="done() called multiple times in hook &lt;Testing RPC method: mailer-SaveToDatabase &quot;before each&quot; hook for &quot;should fail gracefully when params are invalid&quot;&gt; of file E:\bestbooks\packages\bestbooks-api\test\93-mailer-SaveToDatabase.test.js" type="Error"><![CDATA[Error: done() called multiple times in hook <Testing RPC method: mailer-SaveToDatabase "before each" hook for "should fail gracefully when params are invalid"> of file E:\bestbooks\packages\bestbooks-api\test\93-mailer-SaveToDatabase.test.js]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: mailer-ReadFromDatabas should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-ReadFromDatabas should verify mailer-ReadFromDatabas JSON-RPC method does exist" time="0.000" classname="should verify mailer-ReadFromDatabas JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: mailer-ReadFromDatabas should return a valid response from mailer-ReadFromDatabas" time="0.005" classname="should return a valid response from mailer-ReadFromDatabas">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\94-mailer-ReadFromDatabas.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: mailer-ReadFromDatabas should fail gracefully when params are invalid" time="0.005" classname="should fail gracefully when params are invalid">
+      <failure message="Cannot read properties of null (reading &apos;success&apos;)" type="TypeError"><![CDATA[TypeError: Cannot read properties of null (reading 'success')
+    at Context.<anonymous> (test\94-mailer-ReadFromDatabas.test.js:65:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-init" timestamp="2026-04-17T04:10:28" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\95-reporting-init.test.js" time="4.107" failures="1">
+    <testcase name="Testing RPC method: reporting-init should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-init should verify reporting-init JSON-RPC method does exist" time="0.001" classname="should verify reporting-init JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-init should return a valid response from reporting-init" time="0.049" classname="should return a valid response from reporting-init">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-init should fail gracefully when params are invalid" time="0.017" classname="should fail gracefully when params are invalid">
+      <failure message="Expected values to be strictly equal:
+
+true !== false
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+true !== false
+
+    at Context.<anonymous> (test\95-reporting-init.test.js:65:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -true
+      +false
+      ]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-copy" timestamp="2026-04-17T04:10:32" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\96-reporting-copy.test.js" time="4.059" failures="1">
+    <testcase name="Testing RPC method: reporting-copy should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-copy should verify reporting-copy JSON-RPC method does exist" time="0.001" classname="should verify reporting-copy JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-copy should return a valid response from reporting-copy" time="0.005" classname="should return a valid response from reporting-copy">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\96-reporting-copy.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-copy should fail gracefully when params are invalid" time="0.010" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-BalanceSheet" timestamp="2026-04-17T04:10:36" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\97-reporting-BalanceSheet.test.js" time="4.046" failures="1">
+    <testcase name="Testing RPC method: reporting-BalanceSheet should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-BalanceSheet should verify reporting-BalanceSheet JSON-RPC method does exist" time="0.000" classname="should verify reporting-BalanceSheet JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-BalanceSheet should return a valid response from reporting-BalanceSheet" time="0.009" classname="should return a valid response from reporting-BalanceSheet">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\97-reporting-BalanceSheet.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-BalanceSheet should fail gracefully when params are invalid" time="0.003" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-IncomeStatement" timestamp="2026-04-17T04:10:40" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\98-reporting-IncomeStatement.test.js" time="4.067" failures="1">
+    <testcase name="Testing RPC method: reporting-IncomeStatement should verify rpcServer is running" time="0.000" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-IncomeStatement should verify reporting-IncomeStatement JSON-RPC method does exist" time="0.000" classname="should verify reporting-IncomeStatement JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-IncomeStatement should return a valid response from reporting-IncomeStatement" time="0.020" classname="should return a valid response from reporting-IncomeStatement">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\98-reporting-IncomeStatement.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-IncomeStatement should fail gracefully when params are invalid" time="0.013" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+  <testsuite name="Testing RPC method: reporting-TrialBalance" timestamp="2026-04-17T04:10:44" tests="4" file="E:\bestbooks\packages\bestbooks-api\test\99-reporting-TrialBalance.test.js" time="4.081" failures="1">
+    <testcase name="Testing RPC method: reporting-TrialBalance should verify rpcServer is running" time="0.001" classname="should verify rpcServer is running">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-TrialBalance should verify reporting-TrialBalance JSON-RPC method does exist" time="0.000" classname="should verify reporting-TrialBalance JSON-RPC method does exist">
+    </testcase>
+    <testcase name="Testing RPC method: reporting-TrialBalance should return a valid response from reporting-TrialBalance" time="0.019" classname="should return a valid response from reporting-TrialBalance">
+      <failure message="Expected values to be strictly equal:
+
+false !== true
+" type="AssertionError"><![CDATA[AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at Context.<anonymous> (test\99-reporting-TrialBalance.test.js:53:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+      + expected - actual
+
+      -false
+      +true
+      ]]></failure>
+    </testcase>
+    <testcase name="Testing RPC method: reporting-TrialBalance should fail gracefully when params are invalid" time="0.018" classname="should fail gracefully when params are invalid">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,39 @@
+[
+  {
+    "method": "total",
+    "description": "Fetches total number of json-rpc methods.",
+    "parameters": {
+    },
+    "returns": {
+        "type": "number",
+        "description": "total number of json-rpc methods."
+    },
+    "errors": {
+      "404": "User not found",
+      "500": "Internal server error"
+    }
+  },
+  {
+    "method": "updateUser",
+    "description": "Updates user information.",
+    "parameters": {
+      "userId": {
+        "type": "string",
+        "description": "Unique identifier for the user."
+      },
+      "email": {
+        "type": "string",
+        "description": "New email address."
+      }
+    },
+    "returns": {
+      "type": "boolean",
+      "description": "Indicates success or failure."
+    },
+    "errors": {
+      "400": "Invalid input format",
+      "404": "User not found",
+      "500": "Internal server error"
+    }
+  }
+]
