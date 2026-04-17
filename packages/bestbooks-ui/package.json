@@ -1,0 +1,98 @@
+{
+    "name": "bestbooks",
+    "version": "1.0.0-alpha",
+    "description": "BestBooks Accounting Application Framework GUI",
+    "main": "index.js",
+    "build": {
+        "appId": "work.pingleware.bestbooks",
+        "productName": "BestBooks",
+        "buildVersion": "1.0.0.1",
+        "copyright": "Copyright © 2018-2023 ${author}",
+        "publish": [
+            {
+                "provider": "github",
+                "repo": "git@github.com:pingleware/bestbooks.git",
+                "owner": "PressPage Entertainment Inc DBA PINGLEWARE",
+                "private": false,
+                "releaseType": "prerelease",
+                "publishAutoUpdate": true
+            }
+        ],
+        "win": {
+            "icon": "assets/bestbooks.png",
+            "target": "nsis"
+        },
+        "linux": {
+            "target": "deb",
+            "icon": "assets/bestbooks.png",
+            "category": "Financial",
+            "synopsis": "BestBooks Accounting Application Framework"
+        },
+        "mac": {
+            "target": "mas",
+            "type": "distribution",
+            "hardenedRuntime": false,
+            "gatekeeperAssess": false,
+            "category": "public.app-category.financial",
+            "icon": "assets/bestbooks.icns",
+            "entitlements": "build/entitlements.mas.plist",
+            "entitlementsInherit": "build/entitlements.mas.inherit.plist",
+            "provisioningProfile": "build/BestBooks.provisionprofile"
+        },
+        "dmg": {
+            "artifactName": "${productName}-${version}_OSX.${ext}",
+            "icon": "assets/bestbooks.icns",
+            "contents": [
+                {
+                    "x": 110,
+                    "y": 150
+                },
+                {
+                    "x": 240,
+                    "y": 150,
+                    "type": "link",
+                    "path": "/Applications"
+                }
+            ],
+            "sign": true
+        },
+        "files": [],
+        "extraFiles": [],
+        "portable": {
+            "artifactName": "${productName}-${version}_Portable.${ext}"
+        },
+        "buildDependenciesFromSource": true
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "electron .",
+        "debug": "nodemon electron . -menu=on",
+        "dist:mac": "electron-builder --mac --universal",
+        "dist:win": "npm run dist:win:x64 && npm run dist:win:arm64",
+        "dist:win:x64": "electron-builder --win --x64 --config.nsis.oneClick=false",
+        "dist:win:arm64": "electron-builder --win --arm64 --config.nsis.oneClick=false"
+    },
+    "keywords": [
+        "BestBooks Accounting Application Framework"
+    ],
+    "author": "PRESSPAGE ENTERTAINMENT INC dba PINGLEWARE <maintainers@pingleware.work>",
+    "homepage": "https://github.com/pingleware/bestbooks",
+    "funding": "https://github.com/sponsors/pingleware",
+    "bugs": {
+        "url": "https://pingleware.support"
+    },
+    "license": "CC-BY-4.0",
+    "devDependencies": {
+        "electron": "^41.2.1",
+        "electron-builder": "^26.8.1",
+        "nodemon": "^3.1.0"
+    },
+    "dependencies": {
+        "crypto": "^1.0.1",
+        "http": "^0.0.1-security",
+        "json-rpc-2.0": "^1.7.1",
+        "node-fetch": "^3.3.2",
+        "path": "^0.12.7",
+        "yargs": "^17.7.2"
+    }
+}
