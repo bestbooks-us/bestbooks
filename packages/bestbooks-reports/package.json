@@ -1,9 +1,13 @@
 {
   "name": "@pingleware/bestbooks-reports",
-  "version": "1.2.5",
+  "version": "1.3.0",
   "description": "Reports module for BestBooks Accounting Application Framework",
   "main": "index.js",
   "files": [
+    "exchange/**",
+    "ifrs/**",
+    "ifrs-sme/**",
+    "validation/**",
     "xslt/**",
     "account-payables-aging.js",
     "account-receivables-aging.js",
