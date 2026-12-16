@@ -18,7 +18,7 @@
     "formatReport.js",
     "general-ledger.js",
     "income-statement.js",
-    "journal0transaction.js",
+    "journal-transaction.js",
     "noteToFinancialStatements.js",
     "purchase-order.js",
     "report.js",
