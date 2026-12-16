@@ -70,6 +70,10 @@
     </xsl:for-each>
 
 </table>
+<fieldset>
+    <legend>Management|Accountant|Auditor Note(s)</legend>
+    <p><xsl:value-of select="//notes" /></p>
+</fieldset>
 
 </body>
 </html>

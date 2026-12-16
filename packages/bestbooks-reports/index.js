@@ -3,7 +3,6 @@
 const os = require('os');
 const fs = require('fs');
 const path = require('path');
-const ExcelJS = require('exceljs');
 
 
 async function init() {
@@ -17,14 +16,16 @@ async function init() {
         "breakeven-analysis.xslt",
         "budget-vs-actual.xslt",
         "customer-estimate.xslt",
+        "general-ledger.xslt",
         "income-statement.xslt",
         "income-statement-geographic.xslt",
+        "journal-transaction.xslt",
         "note-to-financial-statements.xslt",
         "purchase-order.xslt",
         "statement-in-change-in-equity.xslt",
         "statement-of-cash-flows.xslt",
         "trial-balance.xslt",
-        "retained-earnings.xslt"
+        "retained-earnings.xslt" 
     ];
     let copied = 0;
 
@@ -69,7 +70,9 @@ const AccountsReceivablesAging = require('./account-receivables-aging');
 const BalanceSheet = require('./balance-sheet');
 const BreakevenAnalysis = require('./breakeven-analysis');
 const BudgetVsActual = require('./budget-vs-actual');
+const GeneralLedger = require('./general-ledger');
 const IncomeStatement = require('./income-statement');
+const JournalTransaction = require('./journal-transaction');
 const StatementCashFlows = require('./statementCashFlows');
 const StatementChangeInEquity = require('./statementChangeOfEquity');
 const TrialBalance = require('./trial-balance');
@@ -77,7 +80,6 @@ const RetainedEarningsReport = require('./retained-earnings');
 const PurchaseOrder = require('./purchase-order');
 const CustomerEstimate = require('./customer-estimate');
 const NoteToFinancialStatements = require('./noteToFinancialStatements');
-
 
 const parseString = require('xml2js').parseString;
 const {
@@ -96,7 +98,9 @@ module.exports = {
     BalanceSheet,
     BreakevenAnalysis,
     BudgetVsActual,
+    GeneralLedger,
     IncomeStatement,
+    JournalTransaction,
     TrialBalance,
     StatementCashFlows,
     StatementChangeInEquity,

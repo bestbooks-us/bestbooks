@@ -7,16 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## [1.3.0]
 
 ### Added
-- IFRS Full reporting framework
-- IFRS for SMEs reporting framework
-- IFRS XML schema
-- XBRL export support
-- Validation framework
-- ELMX disclosure package support
+- General Ledger
+- Journal Transaction
 - Additional XSLT report templates
 
 ### Changed
-- N/A
+- Revised statement-in-change-in-equity.xslt with improved formatting and standardized equity statement presentation
 
 ### Fixed
 - N/A
