@@ -51,8 +51,10 @@ balance-sheet.xslt
 breakeven-analysis.xslt
 budget-vs-actual.xslt
 customer-estimate.xslt
+general-ledger.xslt
 income-statement.xslt
 income-statement-geographic.xslt
+journal-transaction.xslt
 purchase-order.xslt
 retained-earnings.xslt
 statement-in-change-in-equity.xslt
