@@ -88,11 +88,11 @@ trial-balance.xslt
 
 ### General Ledger
 
-![general-ledger](https://github.com/pingleware/bestbooks-reports/blob/master/image/README/general-ledger.png)
+![general-ledger](https://github.com/bestbooks-us/bestbooks/blob/main/packages/bestbooks-reports/image/README/general-ledger.png)
 
 ### Journal Transactions Report
 
-![journal-transaction](https://github.com/pingleware/bestbooks-reports/blob/master/image/README/journal-transaction.png)
+![journal-transaction](https://github.com/bestbooks-us/bestbooks/blob/main/packages/bestbooks-reports/image/README/journal-transaction.png)
 
 ### Account Payables Aging
 
