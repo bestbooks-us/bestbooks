@@ -121,3 +121,36 @@ trial-balance.xslt
 ### Retained Earnings
 
 ![retained-earnings.png](https://github.com/pingleware/bestbooks-reports/blob/master/image/README/retained-earnings.png)
+
+# Test Driver Development (TDD)
+The following tests were created.
+```sh
+test/1-incomestatement.test.js
+test/10-breakevenanalysis.test.js
+test/11-budgetvsactual.test.js
+test/12-statementofchangeinequity.test.js
+test/13-notetofinancialstatement.test.js
+test/14-generalledger.test.js
+test/15-journaltransaction.test.js
+test/2-balancesheet.test.js
+test/3-trialbalance.test.js
+test/4-retainedearnings.test.js
+test/5-purchaseorder.test.js
+test/6-customerestimate.test.js
+test/7-statementofcashflows.test.js
+test/8-accountpayablesaging.test.js
+test/9-accountreceivablesaging.test.js
+```
+to run tests,
+```sh
+npm test
+```
+and produces the following Test Results file below.
+
+## [Test Results](./test-results.md)
+
+# End of Life Doctrine
+
+When a piece of software is useful there should never be an end-of-life doctrine. The goal of this software is to achieve immortality ;). When this software has reached that stage, this project may appear abandon but the opposit is true. This software has achieve that state where maintenance is no longer required.
+
+Patrick O. Ingle
