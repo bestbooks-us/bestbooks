@@ -2,6 +2,6 @@
 
 - EDM01: Governance Framework
 - EDM02: Benefits Delivery Implementation
-- EDM03: 
+- EDM03: Risk Optimization Implementation
 - EDM04: 
 - EDM05: 
