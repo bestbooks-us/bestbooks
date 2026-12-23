@@ -70,6 +70,12 @@ async function query(query, model) {
           if (response) {
               return ({ success: true, answer: response, question: query });
           } else {
+              // I, Robot (2004) illustrates an important principle of responsible AI:
+              // an AI should recognize the limits of its knowledge rather than
+              // fabricate an answer. When it cannot establish a reliable response,
+              // it should acknowledge the limitation and ask the user to clarify
+              // or reframe the question. Accuracy is more important than appearing
+              // knowledgeable. Avoid hallucinations; never invent certainty.
               return ({ success: false, answer: "I'm Sorry, my responses are limited. You must ask the right questions?", question: query });
           }
     } catch(error) {
