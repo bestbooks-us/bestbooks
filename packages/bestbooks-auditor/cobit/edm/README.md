@@ -4,4 +4,4 @@
 - EDM02: Benefits Delivery Implementation
 - EDM03: Risk Optimization Implementation
 - EDM04: Resource Optimization Implementation
-- EDM05: 
+- EDM05: Stakeholder Transparency Implementation
