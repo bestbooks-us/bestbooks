@@ -1,6 +1,6 @@
 # Deliver, Service, and Support (DSS) Domain
 
-- DSS01: Manage Operations.
+- [DSS01: Manage Operations](./dss01.js).
 - DSS02: Manage Service Requests and Incidents.
 - DSS03: Manage Problems.
 - DSS04: Manage Continuity.
