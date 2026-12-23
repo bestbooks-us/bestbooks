@@ -57,5 +57,26 @@ income statement shows the percentage of total revenu by location as defined in 
 ## Trial Balance
 ![Trial Balance](https://raw.githubusercontent.com/pingleware/bestbooks/main/images/README/trial-balance.png)
 
+## General Ledger
+
+![general-ledger](https://github.com/bestbooks-us/bestbooks/blob/main/packages/bestbooks-reports/image/README/general-ledger.png)
+
+## Journal Transactions Report
+
+![journal-transaction](https://github.com/bestbooks-us/bestbooks/blob/main/packages/bestbooks-reports/image/README/journal-transaction.png)
+
 # Future Addition
 - Cost Accounting and Profitability Analysis System (CAPAS)
+
+# Migration Strategy to monorepo
+The Bestbooks Accounting Application Framework was originally developed using separate github repositories. This is the build, deployment and archive strategy for this migration.
+
+1. Clone the targeted package under bestbooks/packages
+2. Modify .git/config to reflect the monorepo
+3. Modify package.json to reflect the monorepo
+4. Add missing tests includig updating package.json for testing
+5. Run the test and fix until all tests pass
+6. Increment the version number appropriately
+7. Commit to github
+8. Publish to npmjs.com
+9. Archive the former github repository
